@@ -1,9 +1,13 @@
 # YOPHA = `Yo`ur `Pha`rmacy
 ### What is YOPHA?
 
-* Application to offer the list of pharmacies considering the **`medicine's price and distance`** for users
-* Target user : whoever want to check the prices of medicine + pharmacies
-* Type : application
+* Application to offer the list of pharmacies considering the **`OTC's price and distance`** for users
+* Target user : whoever want to check the prices of medicine
+* Type : android application
+
+`OTC :  medicines sold directly to a consumer without a requirement for a prescription from a healthcare professional, as opposed to prescription drugs`
+
+_- https://en.wikipedia.org/wiki/Over-the-counter_drug_
 
 ***
 
@@ -11,18 +15,18 @@
 
 <img width="800" alt="스크린샷 2021-03-31 오후 9 00 23" src="https://user-images.githubusercontent.com/50359820/113151628-3ea62380-9270-11eb-83ea-4071b0617f3c.png">
 
-* In some cases, the difference in medicine prices is **severe**
-* Also, consumers **couldn't find out** the specific price of the medicine (unless you visit the pharmacy in person and ask) 
+* In some cases, the difference in medicine(OTC) prices is **severe**
+* Also, consumers **`couldn't find out`** the specific price of the medicine (unless you visit the pharmacy in person and ask) 
 
 _References_
 _1. http://sateconomy.co.kr/View.aspx?No=1013836_
 _2. https://www.yna.co.kr/view/MYH20200221004800797_
 
 ## Objective
-1. Drug price information
-2. Search for pharmacies around users
-3. Detailed information of each pharmacy
-4. Database modification with user engagement
+1. Offer **OTC price information** to consumer
+2. Offer **search operation** for pharmacies around users
+3. Offer **detailed information** (hours of operation, address, ...) of each pharmacy
+4. Offer **database modification** with **user engagement**
 
  
 ## Dataset
@@ -30,6 +34,8 @@ _2. https://www.yna.co.kr/view/MYH20200221004800797_
 
 ## Target
 * Whoever want to check the prices of medicine
+
+## Expectation
 
 
 
