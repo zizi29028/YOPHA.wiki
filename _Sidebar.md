@@ -1,7 +1,7 @@
 ## English
 **[Home](https://github.com/zizi29028/YOPHA/wiki)**
 
-**[Introduction](https://github.com/zizi29028/YOPHA/wiki)**
+**[Introduction](https://github.com/zizi29028/YOPHA/wiki/Introduction)**
 
 **[User guide](https://github.com/zizi29028/YOPHA/wiki/User-Guide)**
 
