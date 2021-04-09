@@ -35,7 +35,6 @@ _2. https://www.yna.co.kr/view/MYH20200221004800797_
 ## Target
 * Whoever want to check the prices of medicine
 
-## Expectation
 
 
 
