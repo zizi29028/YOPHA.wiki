@@ -1,6 +1,6 @@
 ## Marketing plan - Background research
 * ###  Competitors     
-     There is no application having the same functions with ’YOPHA’   
+     There is no application having the same functions with `’YOPHA’`   
   
 ![image](https://user-images.githubusercontent.com/64179014/121639310-53503480-cac7-11eb-875a-1c6c0c92d76d.png)
 
