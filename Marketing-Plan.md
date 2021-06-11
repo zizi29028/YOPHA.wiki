@@ -1,43 +1,44 @@
-## Pre-Launch Marketing     
-    
+## Marketing plan - Background research
+* ###  Competitors     
+     There is no application having the same functions with ’YOPHA’   
+  
+![image](https://user-images.githubusercontent.com/64179014/121639310-53503480-cac7-11eb-875a-1c6c0c92d76d.png)
 
-### **1. Target setting**
- 
-       All ages to purchase OTC
+* ###  OTC market trends
+    - `0.2% increase` year-on-year
+    - OTC market increased little with the Covid-19 situation
+    - But 24 of the 44 pharmaceutical companies that (have made more than 10 billion OTC sales in the past nine months) have seen their sales `decline`.
+    - Need `new marketing strategies` with changing society
 
-### **2. Social promotion**    
+         ![image](https://user-images.githubusercontent.com/64179014/121640935-885d8680-cac9-11eb-957b-a2f76c655a3d.png)
 
-       Facebook, Instagram, youtube
- 
-### **3. Beta test event**
+* ###   The change of Healthcare consumer trends
+ In the past, consumers buying OTC drugs simply being recommended by a pharmacist.
 
-       Marketing after app release: Post-Launch Marketing
-       App Operational Stage Marketing: Retention Stage Marketing
+   ![image](https://user-images.githubusercontent.com/64179014/121641253-eab68700-cac9-11eb-86ed-b27ba25b406d.png)
 
+ Currently, most of OTC consumers are check the information before buying OTC drugs
 
+   ![image](https://user-images.githubusercontent.com/64179014/121641903-c018fe00-caca-11eb-8a9c-979a833c53c5.png)
 
-       Analyze Application: A service that recommends pharmacies to users in consideration of the price and distance of OTC
+* ###   The change of Healthcare consumer trends
+   + Currently, 78% of OTC consumers are check the information before buying OTC drugs    
+   + 75% of OTC drugs consumers find information by their smartphone 
 
+  ![image](https://user-images.githubusercontent.com/64179014/121642203-27cf4900-cacb-11eb-9867-e4802ea665d8.png)
 
+## Marketing plan - Direction and Object
+* The purchase of OCT drugs is increasing and OTC drug brands are also actively carrying out marketing strategies by promoting them through SNS. 
 
-       Competition Application: X
+* The `problem` is that even in this situation, `it is not easy to check the price of OTC drugs`.
 
+* We will promote by emphasizing that `the price of OTC drugs can not be found anywhere`, despite the growing tendency of users’ needs.
 
+   ![image](https://user-images.githubusercontent.com/64179014/121643334-abd60080-cacc-11eb-9be5-a2651585e69b.png)
+   ![image](https://user-images.githubusercontent.com/64179014/121643438-c8723880-cacc-11eb-9a9c-7a9d68326e2c.png)
+   ![image](https://user-images.githubusercontent.com/64179014/121644135-9ad9bf00-cacd-11eb-8579-845e578ed740.png)
 
-       Situation: The OTC market is also booming as interest in health increases around the world due to the Korona 19 situation.
+## Marketing plan - Targeting and Socia promotion
+ * OTC drugs are sold by all ages, so promote applications using SNS platforms such as `Youtube`, which are used throughout the generation
 
-       
-
-       The trend of OTC brands advertising drugs on YouTube.
-       https://www.thinkwithgoogle.com/intl/ko-kr/marketing-resources/새로운-헬스-케어-소비자-트렌드에-맞춘-일반의약품otc-브랜드의-youtube-활용-전략/
-
-
-
-       Directions and Objectives: OTC purchases are increasing and OTC brands are also actively carrying out marketing strategies by promoting them through YouTube. The problem is that even in this situation, it is not easy to check the price of OTC.
-
-
-
-       Communication direction: Add to OTC advertisement
-
-
-
+   ![image](https://user-images.githubusercontent.com/64179014/121643886-4df5e880-cacd-11eb-9b1a-4515564154d4.png)
