@@ -39,6 +39,5 @@
 
        Communication direction: Add to OTC advertisement
 
-![image](https://user-images.githubusercontent.com/64179014/121626543-95ba4700-cab0-11eb-8c81-eacb44137096.png)
 
 
