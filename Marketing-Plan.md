@@ -26,6 +26,7 @@
    + 75% of OTC drugs consumers find information by their smartphone 
 
   ![image](https://user-images.githubusercontent.com/64179014/121642203-27cf4900-cacb-11eb-9867-e4802ea665d8.png)
+---------------------------------
 
 ## Marketing plan - Direction and Object
 * The purchase of OCT drugs is increasing and OTC drug brands are also actively carrying out marketing strategies by promoting them through SNS. 
@@ -37,8 +38,16 @@
    ![image](https://user-images.githubusercontent.com/64179014/121643334-abd60080-cacc-11eb-9be5-a2651585e69b.png)
    ![image](https://user-images.githubusercontent.com/64179014/121643438-c8723880-cacc-11eb-9a9c-7a9d68326e2c.png)
    ![image](https://user-images.githubusercontent.com/64179014/121644135-9ad9bf00-cacd-11eb-8579-845e578ed740.png)
+--------------------------------------------
 
-## Marketing plan - Targeting and Socia promotion
- * OTC drugs are sold by all ages, so promote applications using SNS platforms such as `Youtube`, which are used throughout the generation
+## Marketing plan - Targeting and Social promotion
+ - **Target** : OTC drugs are sold by all ages
+
+ - **Beta test event**
+     - Post-Launch Marketing     
+          -promote applications using SNS platforms such as `Youtube`, which are used throughout the generation
+     - Retention Stage Marketing
+
+ - **Application analysis**: A service that recommends pharmacies to users in consideration of the price and distance of OTC
 
    ![image](https://user-images.githubusercontent.com/64179014/121643886-4df5e880-cacd-11eb-9b1a-4515564154d4.png)
