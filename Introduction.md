@@ -35,6 +35,26 @@ _2. https://www.yna.co.kr/view/MYH20200221004800797_
 ## Dataset
 <img width="732" alt="스크린샷 2021-03-31 오후 10 40 54" src="https://user-images.githubusercontent.com/50359820/113153559-2f27da00-9272-11eb-9547-77b8c8488890.png">
 
+### We have 3 dataset table
+* Drug      
+       - Korea Consumer Agency's OTC price information data      
+       - Drug type, Manufacturer, Name, Region, Price information      
+
+![image](https://user-images.githubusercontent.com/64179014/121634727-0fa5fc80-cac0-11eb-8445-423cf6bcb79e.png)
+![image](https://user-images.githubusercontent.com/64179014/121634772-24829000-cac0-11eb-9ba4-6449196b56c0.png)
+
+* Pharmacy    
+        - National Pharmacy Information Support Service Api     
+        - Location, Operating hours, Phone number, Address       
+
+![image](https://user-images.githubusercontent.com/64179014/121635402-23059780-cac1-11eb-9a41-fda9a06c7787.png)
+
+* Test     
+        - User input
+        - Pharmacy address, Pharmacy name, Drugs
+
+![image](https://user-images.githubusercontent.com/64179014/121635598-7a0b6c80-cac1-11eb-963e-e8defced5e98.png)
+
 ## Target
 * Whoever want to check the prices of medicine
 
