@@ -4,6 +4,25 @@
   
 ![image](https://user-images.githubusercontent.com/64179014/121639310-53503480-cac7-11eb-875a-1c6c0c92d76d.png)
 
+* ###  postings     
+
+![image](https://user-images.githubusercontent.com/50359820/121802516-b385d880-cc77-11eb-9f96-3b3baa9abd17.png)
+
+* Consumers want to **`know`** which pharmacies sell some OTC drugs at a **`low price`**.
+* It's hard to get that information **`unless you visit that pharmacy in person`**.
+* There are many **`postings`** on the Internet **`asking`** for cheap OTC drugs and pharmacies.
+* Also, there are many **`postings`** that **`share`** that information.
+
+
+* ###  How to get the price data
+
+* When users input the information of OTC drugs' price, they can get little cash on application. such as cashwalk, cashslide. (creating this cash through banner ads within the application, such as Google ad).
+
+* Marketing buzz : Promoting acquaintances around them and trying to accumulate data through word-of-mouth marketing through everytime, Facebook, and Instagram, which are frequently used by college students.
+
+* Providing linked services with the OTC drug brands (Promoting products through banners <–> discount coupons for that products from pharmacies)
+
+
 * ###  OTC market trends
     - `0.2% increase` year-on-year
     - OTC market increased little with the Covid-19 situation
