@@ -16,11 +16,11 @@
 
 * ###  How to get the price data
 
-* When users input the information of OTC drugs' price, they can get little cash on application. such as cashwalk, cashslide. (creating this cash through banner ads within the application, such as Google ad).
+* When users **`input the information`** of OTC drugs' price, they can **`get little cash`** on application. such as cashwalk, cashslide. (creating this cash through banner ads within the application, such as Google ad).
 
-* Marketing buzz : Promoting acquaintances around them and trying to accumulate data through word-of-mouth marketing through everytime, Facebook, and Instagram, which are frequently used by college students.
+* Marketing buzz : **`Promoting acquaintances around them`** and trying to accumulate data through **`word-of-mouth marketing`** through everytime, Facebook, and Instagram, which are frequently used by college students.
 
-* Providing linked services with the OTC drug brands (Promoting products through banners <–> discount coupons for that products from pharmacies)
+* Providing **`linked services `**with the OTC drug brands (Promoting products through banners <–> discount coupons for that products from pharmacies)
 
 
 * ###  OTC market trends
